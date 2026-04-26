@@ -1,4 +1,4 @@
-# Signals-Before-the-Noise# 🕵️ Threat Hunt Report: **Signals Before the Noise, External RDP Compromise**
+# 🕵️ Threat Hunt Report: **Signals Before the Noise, External RDP Compromise**
 
 **Analyst:** Gabriel Martini
 
